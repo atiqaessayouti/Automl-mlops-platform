@@ -359,25 +359,4 @@ stockage DVC distant ou service payant n’est configuré.
 ## Captures d’écran
 
 Les captures finales conservées sont listées dans
-[docs/screenshots/README.md](docs/screenshots/README.md). Les six captures
-historiques des tests sont gardées dans `screenshots/tests/` et sont identifiées
-comme historiques; elles ne doivent pas être présentées comme l’interface
-finale actuelle.
-
-## Limites et prochaines étapes
-
-- Configurer un remote DVC choisi et autorisé si les données doivent être
-  récupérables depuis une autre machine.
-- Le prétraitement est reproductible via `src/preprocess.py`, mais reste une
-  étape locale manuelle avant `dvc repro`, afin de préserver les pointeurs DVC
-  existants.
-- MLflow est local, sans serveur Compose ni stockage partagé.
-- Les conteneurs vérifiés servent le modèle et les métriques actuels; les
-  empreintes des fichiers dans l’API et le dashboard correspondent aux
-  artefacts locaux.
-- Des avertissements non bloquants restent à examiner : Vega au premier rendu,
-  dépréciation Starlette/httpx, dépréciation de `SVC(probability=True)` et
-  avertissement MLflow sur le chargement d’artefacts sérialisés.
-- Compléter les captures de l’architecture, du prétraitement, de Pytest et des
-  conteneurs. Le workflow GitHub Actions a réussi, mais sa capture d’écran
-  reste à enregistrer.
+[docs/screenshots/README.md](docs/screenshots/README.md) 
