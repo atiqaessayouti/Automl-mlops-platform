@@ -12,15 +12,6 @@ de clients d’un opérateur télécom à partir du dataset Telco Customer Churn
 - MISBAH KAOUTAR
 
 > **État vérifié le 25 novembre 2026 :** Pytest : **20 réussis, 0 échec,
-> 1 avertissement** Starlette/httpx.
-> Les captures du dashboard et les résultats de prédiction ci-dessous ont été
-> obtenus sur la version française mise à jour localement le 25 novembre 2026.
-> Les quatre services Docker sont actifs. Les images API et dashboard ont été
-> reconstruites après l’entraînement Optuna; l’API conteneurisée et le modèle
-> local renvoient tous deux 0,3468 pour le même profil de contrôle.
-> Le workflow GitHub Actions sur `main` a réussi pour le commit `736045f`.
-> Aucun remote DVC n’est configuré; les données préparées et les métadonnées
-> MLflow locales ne sont pas publiées dans Git.
 
 ## Présentation
 
@@ -40,8 +31,7 @@ uniquement un notebook d’entraînement.
 
 ## Aperçu de l’interface
 
-Les images de cette section sont des captures réelles de la version française
-du dashboard. Les nombres affichés sont ceux des artefacts présents au moment
+Les images de cette section sont des captures réelles de du dashboard. Les nombres affichés sont ceux des artefacts présents au moment
 de la capture ; ils ne constituent pas une garantie pour un nouvel entraînement.
 
 ### Vue d’ensemble
